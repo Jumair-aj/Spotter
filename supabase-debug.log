@@ -1,0 +1,146 @@
+createClient called at 2026-03-01T08:18:02.671Z
+createClient called at 2026-03-01T08:19:10.243Z
+createClient called at 2026-03-01T10:20:11.822Z
+SIGNUP - Result: {
+  "data": {
+    "user": {
+      "id": "c219c769-9e61-40cb-9ac5-28e7049e6b93",
+      "aud": "authenticated",
+      "role": "authenticated",
+      "email": "jumair1111@gmail.com",
+      "phone": "",
+      "confirmation_sent_at": "2026-03-01T10:20:13.073166649Z",
+      "app_metadata": {
+        "provider": "email",
+        "providers": [
+          "email"
+        ]
+      },
+      "user_metadata": {
+        "email": "jumair1111@gmail.com",
+        "email_verified": false,
+        "phone_verified": false,
+        "sub": "c219c769-9e61-40cb-9ac5-28e7049e6b93"
+      },
+      "identities": [
+        {
+          "identity_id": "3ef34627-04c4-416d-8e5d-397682ecf4f6",
+          "id": "c219c769-9e61-40cb-9ac5-28e7049e6b93",
+          "user_id": "c219c769-9e61-40cb-9ac5-28e7049e6b93",
+          "identity_data": {
+            "email": "jumair1111@gmail.com",
+            "email_verified": false,
+            "phone_verified": false,
+            "sub": "c219c769-9e61-40cb-9ac5-28e7049e6b93"
+          },
+          "provider": "email",
+          "last_sign_in_at": "2026-02-28T22:30:04.36318Z",
+          "created_at": "2026-02-28T22:30:04.363237Z",
+          "updated_at": "2026-02-28T22:30:04.363237Z",
+          "email": "jumair1111@gmail.com"
+        }
+      ],
+      "created_at": "2026-02-28T22:30:04.353975Z",
+      "updated_at": "2026-03-01T10:20:14.469882Z",
+      "is_anonymous": false
+    },
+    "session": null
+  },
+  "error": null
+}
+createClient called at 2026-03-01T10:22:24.530Z
+createClient called at 2026-03-01T10:22:43.615Z
+createClient called at 2026-03-01T10:23:09.124Z
+createClient called at 2026-03-01T10:23:25.951Z
+SIGNUP - Result: {
+  "data": {
+    "user": {
+      "id": "c219c769-9e61-40cb-9ac5-28e7049e6b93",
+      "aud": "authenticated",
+      "role": "authenticated",
+      "email": "jumair1111@gmail.com",
+      "phone": "",
+      "confirmation_sent_at": "2026-03-01T10:23:26.205678158Z",
+      "app_metadata": {
+        "provider": "email",
+        "providers": [
+          "email"
+        ]
+      },
+      "user_metadata": {
+        "email": "jumair1111@gmail.com",
+        "email_verified": false,
+        "phone_verified": false,
+        "sub": "c219c769-9e61-40cb-9ac5-28e7049e6b93"
+      },
+      "identities": [
+        {
+          "identity_id": "3ef34627-04c4-416d-8e5d-397682ecf4f6",
+          "id": "c219c769-9e61-40cb-9ac5-28e7049e6b93",
+          "user_id": "c219c769-9e61-40cb-9ac5-28e7049e6b93",
+          "identity_data": {
+            "email": "jumair1111@gmail.com",
+            "email_verified": false,
+            "phone_verified": false,
+            "sub": "c219c769-9e61-40cb-9ac5-28e7049e6b93"
+          },
+          "provider": "email",
+          "last_sign_in_at": "2026-02-28T22:30:04.36318Z",
+          "created_at": "2026-02-28T22:30:04.363237Z",
+          "updated_at": "2026-02-28T22:30:04.363237Z",
+          "email": "jumair1111@gmail.com"
+        }
+      ],
+      "created_at": "2026-02-28T22:30:04.353975Z",
+      "updated_at": "2026-03-01T10:23:27.448114Z",
+      "is_anonymous": false
+    },
+    "session": null
+  },
+  "error": null
+}
+createClient called at 2026-03-01T10:24:37.655Z
+createClient called at 2026-03-01T10:24:39.124Z
+createClient called at 2026-03-01T10:24:46.487Z
+createClient called at 2026-03-01T10:24:46.646Z
+createClient called at 2026-03-01T10:24:46.834Z
+createClient called at 2026-03-01T10:24:55.210Z
+createClient called at 2026-03-01T10:25:21.730Z
+createClient called at 2026-03-01T10:25:45.344Z
+createClient called at 2026-03-01T10:25:47.505Z
+createClient called at 2026-03-01T10:28:06.354Z
+createClient called at 2026-03-01T10:36:55.504Z
+createClient called at 2026-03-01T10:37:26.793Z
+createClient called at 2026-03-01T10:37:27.120Z
+createClient called at 2026-03-01T10:37:27.352Z
+createClient called at 2026-03-01T10:37:27.609Z
+createClient called at 2026-03-01T10:37:27.872Z
+createClient called at 2026-03-01T10:37:28.117Z
+createClient called at 2026-03-01T10:37:28.393Z
+createClient called at 2026-03-01T10:37:28.639Z
+createClient called at 2026-03-01T10:37:28.887Z
+createClient called at 2026-03-01T10:37:29.122Z
+createClient called at 2026-03-01T10:37:29.439Z
+createClient called at 2026-03-01T10:37:29.731Z
+createClient called at 2026-03-01T10:37:30.025Z
+createClient called at 2026-03-01T10:37:30.255Z
+createClient called at 2026-03-01T10:37:30.526Z
+createClient called at 2026-03-01T10:37:30.750Z
+createClient called at 2026-03-01T10:37:30.985Z
+createClient called at 2026-03-01T10:37:31.555Z
+createClient called at 2026-03-01T10:37:31.817Z
+createClient called at 2026-03-01T10:37:32.049Z
+createClient called at 2026-03-01T10:37:33.548Z
+createClient called at 2026-03-01T10:37:33.809Z
+createClient called at 2026-03-01T10:37:34.125Z
+createClient called at 2026-03-01T10:37:34.352Z
+createClient called at 2026-03-01T10:44:53.317Z
+createClient called at 2026-03-01T10:44:53.321Z
+createClient called at 2026-03-01T10:46:14.189Z
+createClient called at 2026-03-01T10:51:11.571Z
+createClient called at 2026-03-01T10:51:19.356Z
+createClient called at 2026-03-01T10:53:39.532Z
+createClient called at 2026-03-01T10:53:46.608Z
+createClient called at 2026-03-01T10:53:46.609Z
+createClient called at 2026-03-01T10:54:02.256Z
+createClient called at 2026-03-01T10:54:02.257Z
