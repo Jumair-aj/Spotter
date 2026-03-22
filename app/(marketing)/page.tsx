@@ -14,7 +14,11 @@ export default function MarketingPage() {
 
             <main className="flex-1 flex flex-col items-center justify-between px-6 z-10 py-12">
                 {/* Top Section */}
-                <div className="w-full max-w-lg mt-12 space-y-4">
+                <div className="w-full max-w-lg mt-12 space-y-8">
+                    <div className="flex items-center gap-3">
+                        <img src="/logo.png" alt="SpotterAI Logo" className="w-12 h-12 object-contain" />
+                        <span className="text-2xl font-black text-white tracking-widest uppercase italic">SpotterAI</span>
+                    </div>
                     <h1 className="text-6xl sm:text-8xl font-black tracking-tighter text-white leading-[0.9]">
                         REACH<br />
                         <span className="text-[var(--color-brand-primary)]">YOUR</span><br />

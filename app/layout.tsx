@@ -14,6 +14,10 @@ export const metadata: Metadata = {
     title: "SpotterAI",
     description: "AI-Driven Gym Companion",
     manifest: "/manifest.json",
+    icons: {
+        icon: "/favicon.png",
+        apple: "/icon.png",
+    },
     appleWebApp: {
         capable: true,
         statusBarStyle: "black-translucent",

@@ -1,0 +1,1088 @@
+{
+  "description": "SpotterAI exercise library for public.exercises — upload via Supabase SQL or Table Editor import.",
+  "table": "exercises",
+  "columns": [
+    "name",
+    "muscle_group",
+    "equipment",
+    "difficulty"
+  ],
+  "note": "id and created_at are omitted; DB defaults apply. Use ON CONFLICT (name) DO NOTHING if re-importing.",
+  "count": 179,
+  "exercises": [
+    {
+      "name": "Push-Up",
+      "muscle_group": "Chest",
+      "equipment": "Bodyweight",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Dumbbell Bench Press",
+      "muscle_group": "Chest",
+      "equipment": "Dumbbell",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Machine Chest Press",
+      "muscle_group": "Chest",
+      "equipment": "Machine",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Incline Dumbbell Press",
+      "muscle_group": "Chest",
+      "equipment": "Dumbbell",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Knee Push-Up",
+      "muscle_group": "Chest",
+      "equipment": "Bodyweight",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Barbell Bench Press",
+      "muscle_group": "Chest",
+      "equipment": "Barbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Incline Barbell Bench Press",
+      "muscle_group": "Chest",
+      "equipment": "Barbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Cable Fly",
+      "muscle_group": "Chest",
+      "equipment": "Cable",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Dumbbell Fly",
+      "muscle_group": "Chest",
+      "equipment": "Dumbbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Decline Barbell Bench Press",
+      "muscle_group": "Chest",
+      "equipment": "Barbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Chest Dips",
+      "muscle_group": "Chest",
+      "equipment": "Bodyweight",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Pec Deck Machine",
+      "muscle_group": "Chest",
+      "equipment": "Machine",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Weighted Chest Dips",
+      "muscle_group": "Chest",
+      "equipment": "Bodyweight",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Landmine Press",
+      "muscle_group": "Chest",
+      "equipment": "Barbell",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Decline Dumbbell Fly",
+      "muscle_group": "Chest",
+      "equipment": "Dumbbell",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Close-Grip Dumbbell Press",
+      "muscle_group": "Chest",
+      "equipment": "Dumbbell",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Svend Press",
+      "muscle_group": "Chest",
+      "equipment": "Dumbbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Guillotine Press",
+      "muscle_group": "Chest",
+      "equipment": "Barbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Barbell Floor Press",
+      "muscle_group": "Chest",
+      "equipment": "Barbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Ring Push-Up",
+      "muscle_group": "Chest",
+      "equipment": "Bodyweight",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Hex Press",
+      "muscle_group": "Chest",
+      "equipment": "Dumbbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Lat Pulldown",
+      "muscle_group": "Back",
+      "equipment": "Cable",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Seated Cable Row",
+      "muscle_group": "Back",
+      "equipment": "Cable",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Dumbbell Row",
+      "muscle_group": "Back",
+      "equipment": "Dumbbell",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Machine Row",
+      "muscle_group": "Back",
+      "equipment": "Machine",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Assisted Pull-Up",
+      "muscle_group": "Back",
+      "equipment": "Machine",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Barbell Row",
+      "muscle_group": "Back",
+      "equipment": "Barbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Pull-Up",
+      "muscle_group": "Back",
+      "equipment": "Bodyweight",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "T-Bar Row",
+      "muscle_group": "Back",
+      "equipment": "Barbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Face Pull",
+      "muscle_group": "Back",
+      "equipment": "Cable",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Straight-Arm Pulldown",
+      "muscle_group": "Back",
+      "equipment": "Cable",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Chin-Up",
+      "muscle_group": "Back",
+      "equipment": "Bodyweight",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Cable Pullover",
+      "muscle_group": "Back",
+      "equipment": "Cable",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Weighted Pull-Up",
+      "muscle_group": "Back",
+      "equipment": "Bodyweight",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Pendlay Row",
+      "muscle_group": "Back",
+      "equipment": "Barbell",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Chest-Supported Dumbbell Row",
+      "muscle_group": "Back",
+      "equipment": "Dumbbell",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Single-Arm Cable Row",
+      "muscle_group": "Back",
+      "equipment": "Cable",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Meadows Row",
+      "muscle_group": "Back",
+      "equipment": "Barbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Seal Row",
+      "muscle_group": "Back",
+      "equipment": "Dumbbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Archer Pull-Up",
+      "muscle_group": "Back",
+      "equipment": "Bodyweight",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Dead Stop Barbell Row",
+      "muscle_group": "Back",
+      "equipment": "Barbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Kroc Row",
+      "muscle_group": "Back",
+      "equipment": "Dumbbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Dumbbell Shoulder Press",
+      "muscle_group": "Shoulders",
+      "equipment": "Dumbbell",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Dumbbell Lateral Raise",
+      "muscle_group": "Shoulders",
+      "equipment": "Dumbbell",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Machine Shoulder Press",
+      "muscle_group": "Shoulders",
+      "equipment": "Machine",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Dumbbell Front Raise",
+      "muscle_group": "Shoulders",
+      "equipment": "Dumbbell",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Overhead Press",
+      "muscle_group": "Shoulders",
+      "equipment": "Barbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Arnold Press",
+      "muscle_group": "Shoulders",
+      "equipment": "Dumbbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Cable Lateral Raise",
+      "muscle_group": "Shoulders",
+      "equipment": "Cable",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Reverse Dumbbell Fly",
+      "muscle_group": "Shoulders",
+      "equipment": "Dumbbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Upright Row",
+      "muscle_group": "Shoulders",
+      "equipment": "Barbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Dumbbell Rear Delt Fly",
+      "muscle_group": "Shoulders",
+      "equipment": "Dumbbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Push Press",
+      "muscle_group": "Shoulders",
+      "equipment": "Barbell",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Single-Arm Dumbbell Press",
+      "muscle_group": "Shoulders",
+      "equipment": "Dumbbell",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Behind-the-Neck Press",
+      "muscle_group": "Shoulders",
+      "equipment": "Barbell",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Viking Press",
+      "muscle_group": "Shoulders",
+      "equipment": "Barbell",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Lu Raise",
+      "muscle_group": "Shoulders",
+      "equipment": "Dumbbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Bradford Press",
+      "muscle_group": "Shoulders",
+      "equipment": "Barbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Scott Press",
+      "muscle_group": "Shoulders",
+      "equipment": "Dumbbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Handstand Push-Up",
+      "muscle_group": "Shoulders",
+      "equipment": "Bodyweight",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Javelin Press",
+      "muscle_group": "Shoulders",
+      "equipment": "Barbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Tricep Pushdown",
+      "muscle_group": "Triceps",
+      "equipment": "Cable",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Overhead Dumbbell Extension",
+      "muscle_group": "Triceps",
+      "equipment": "Dumbbell",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Tricep Dip Machine",
+      "muscle_group": "Triceps",
+      "equipment": "Machine",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Diamond Push-Up",
+      "muscle_group": "Triceps",
+      "equipment": "Bodyweight",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Skull Crusher",
+      "muscle_group": "Triceps",
+      "equipment": "Barbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Cable Overhead Extension",
+      "muscle_group": "Triceps",
+      "equipment": "Cable",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Dumbbell Kickback",
+      "muscle_group": "Triceps",
+      "equipment": "Dumbbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Close-Grip Bench Press",
+      "muscle_group": "Triceps",
+      "equipment": "Barbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Rope Pushdown",
+      "muscle_group": "Triceps",
+      "equipment": "Cable",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Weighted Bench Dip",
+      "muscle_group": "Triceps",
+      "equipment": "Bodyweight",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Single-Arm Tricep Pushdown",
+      "muscle_group": "Triceps",
+      "equipment": "Cable",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Tate Press",
+      "muscle_group": "Triceps",
+      "equipment": "Dumbbell",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "JM Press",
+      "muscle_group": "Triceps",
+      "equipment": "Barbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "California Press",
+      "muscle_group": "Triceps",
+      "equipment": "Barbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Tiger Bend Push-Up",
+      "muscle_group": "Triceps",
+      "equipment": "Bodyweight",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Dumbbell Curl",
+      "muscle_group": "Biceps",
+      "equipment": "Dumbbell",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Hammer Curl",
+      "muscle_group": "Biceps",
+      "equipment": "Dumbbell",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Cable Curl",
+      "muscle_group": "Biceps",
+      "equipment": "Cable",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Machine Preacher Curl",
+      "muscle_group": "Biceps",
+      "equipment": "Machine",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Barbell Curl",
+      "muscle_group": "Biceps",
+      "equipment": "Barbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Preacher Curl",
+      "muscle_group": "Biceps",
+      "equipment": "Dumbbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Incline Dumbbell Curl",
+      "muscle_group": "Biceps",
+      "equipment": "Dumbbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Concentration Curl",
+      "muscle_group": "Biceps",
+      "equipment": "Dumbbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "EZ-Bar Curl",
+      "muscle_group": "Biceps",
+      "equipment": "Barbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Spider Curl",
+      "muscle_group": "Biceps",
+      "equipment": "Dumbbell",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Drag Curl",
+      "muscle_group": "Biceps",
+      "equipment": "Barbell",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Bayesian Cable Curl",
+      "muscle_group": "Biceps",
+      "equipment": "Cable",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Zottman Curl",
+      "muscle_group": "Biceps",
+      "equipment": "Dumbbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Waiter Curl",
+      "muscle_group": "Biceps",
+      "equipment": "Dumbbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Crucifix Curl",
+      "muscle_group": "Biceps",
+      "equipment": "Cable",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Bodyweight Squat",
+      "muscle_group": "Quadriceps",
+      "equipment": "Bodyweight",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Leg Press",
+      "muscle_group": "Quadriceps",
+      "equipment": "Machine",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Leg Extension",
+      "muscle_group": "Quadriceps",
+      "equipment": "Machine",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Goblet Squat",
+      "muscle_group": "Quadriceps",
+      "equipment": "Dumbbell",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Barbell Back Squat",
+      "muscle_group": "Quadriceps",
+      "equipment": "Barbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Front Squat",
+      "muscle_group": "Quadriceps",
+      "equipment": "Barbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Walking Lunge",
+      "muscle_group": "Quadriceps",
+      "equipment": "Dumbbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Bulgarian Split Squat",
+      "muscle_group": "Quadriceps",
+      "equipment": "Dumbbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Hack Squat Machine",
+      "muscle_group": "Quadriceps",
+      "equipment": "Machine",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Smith Machine Squat",
+      "muscle_group": "Quadriceps",
+      "equipment": "Machine",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Pause Squat",
+      "muscle_group": "Quadriceps",
+      "equipment": "Barbell",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Single-Leg Leg Press",
+      "muscle_group": "Quadriceps",
+      "equipment": "Machine",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Box Squat",
+      "muscle_group": "Quadriceps",
+      "equipment": "Barbell",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Barbell Lunge",
+      "muscle_group": "Quadriceps",
+      "equipment": "Barbell",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Sissy Squat",
+      "muscle_group": "Quadriceps",
+      "equipment": "Bodyweight",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Zercher Squat",
+      "muscle_group": "Quadriceps",
+      "equipment": "Barbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Jefferson Squat",
+      "muscle_group": "Quadriceps",
+      "equipment": "Barbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Lying Leg Curl",
+      "muscle_group": "Hamstrings",
+      "equipment": "Machine",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Seated Leg Curl",
+      "muscle_group": "Hamstrings",
+      "equipment": "Machine",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Dumbbell Romanian Deadlift",
+      "muscle_group": "Hamstrings",
+      "equipment": "Dumbbell",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Barbell Romanian Deadlift",
+      "muscle_group": "Hamstrings",
+      "equipment": "Barbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Stiff-Leg Deadlift",
+      "muscle_group": "Hamstrings",
+      "equipment": "Barbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Good Morning",
+      "muscle_group": "Hamstrings",
+      "equipment": "Barbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Kettlebell Swing",
+      "muscle_group": "Hamstrings",
+      "equipment": "Dumbbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Nordic Curl",
+      "muscle_group": "Hamstrings",
+      "equipment": "Bodyweight",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Single-Leg Romanian Deadlift",
+      "muscle_group": "Hamstrings",
+      "equipment": "Dumbbell",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Sumo Deadlift",
+      "muscle_group": "Hamstrings",
+      "equipment": "Barbell",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Glute Ham Raise",
+      "muscle_group": "Hamstrings",
+      "equipment": "Bodyweight",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Snatch-Grip Romanian Deadlift",
+      "muscle_group": "Hamstrings",
+      "equipment": "Barbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Inverse Leg Curl",
+      "muscle_group": "Hamstrings",
+      "equipment": "Bodyweight",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Glute Bridge",
+      "muscle_group": "Glutes",
+      "equipment": "Bodyweight",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Cable Kickback",
+      "muscle_group": "Glutes",
+      "equipment": "Cable",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Dumbbell Step-Up",
+      "muscle_group": "Glutes",
+      "equipment": "Dumbbell",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Bodyweight Hip Thrust",
+      "muscle_group": "Glutes",
+      "equipment": "Bodyweight",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Barbell Hip Thrust",
+      "muscle_group": "Glutes",
+      "equipment": "Barbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Sumo Dumbbell Squat",
+      "muscle_group": "Glutes",
+      "equipment": "Dumbbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Cable Pull Through",
+      "muscle_group": "Glutes",
+      "equipment": "Cable",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Curtsy Lunge",
+      "muscle_group": "Glutes",
+      "equipment": "Dumbbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Single-Leg Hip Thrust",
+      "muscle_group": "Glutes",
+      "equipment": "Barbell",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Deficit Reverse Lunge",
+      "muscle_group": "Glutes",
+      "equipment": "Dumbbell",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Frog Pump",
+      "muscle_group": "Glutes",
+      "equipment": "Bodyweight",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "B-Stance Hip Thrust",
+      "muscle_group": "Glutes",
+      "equipment": "Barbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Sprinter Lunge",
+      "muscle_group": "Glutes",
+      "equipment": "Dumbbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Banded Barbell Hip Thrust",
+      "muscle_group": "Glutes",
+      "equipment": "Barbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Standing Calf Raise Machine",
+      "muscle_group": "Calves",
+      "equipment": "Machine",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Seated Calf Raise",
+      "muscle_group": "Calves",
+      "equipment": "Machine",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Bodyweight Calf Raise",
+      "muscle_group": "Calves",
+      "equipment": "Bodyweight",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Dumbbell Calf Raise",
+      "muscle_group": "Calves",
+      "equipment": "Dumbbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Leg Press Calf Raise",
+      "muscle_group": "Calves",
+      "equipment": "Machine",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Smith Machine Calf Raise",
+      "muscle_group": "Calves",
+      "equipment": "Machine",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Single-Leg Calf Raise",
+      "muscle_group": "Calves",
+      "equipment": "Dumbbell",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Donkey Calf Raise",
+      "muscle_group": "Calves",
+      "equipment": "Machine",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Deficit Calf Raise",
+      "muscle_group": "Calves",
+      "equipment": "Dumbbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Tibia Raise",
+      "muscle_group": "Calves",
+      "equipment": "Bodyweight",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Dumbbell Lunge",
+      "muscle_group": "Legs",
+      "equipment": "Dumbbell",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Wall Sit",
+      "muscle_group": "Legs",
+      "equipment": "Bodyweight",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Conventional Deadlift",
+      "muscle_group": "Legs",
+      "equipment": "Barbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Trap Bar Deadlift",
+      "muscle_group": "Legs",
+      "equipment": "Barbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Dumbbell Thruster",
+      "muscle_group": "Legs",
+      "equipment": "Dumbbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Power Clean",
+      "muscle_group": "Legs",
+      "equipment": "Barbell",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Barbell Thruster",
+      "muscle_group": "Legs",
+      "equipment": "Barbell",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Pistol Squat",
+      "muscle_group": "Legs",
+      "equipment": "Bodyweight",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Cossack Squat",
+      "muscle_group": "Legs",
+      "equipment": "Bodyweight",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Clean and Jerk",
+      "muscle_group": "Legs",
+      "equipment": "Barbell",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Plank",
+      "muscle_group": "Core",
+      "equipment": "Bodyweight",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Crunch",
+      "muscle_group": "Core",
+      "equipment": "Bodyweight",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Dead Bug",
+      "muscle_group": "Core",
+      "equipment": "Bodyweight",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Mountain Climber",
+      "muscle_group": "Core",
+      "equipment": "Bodyweight",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Forearm Plank",
+      "muscle_group": "Abs",
+      "equipment": "Bodyweight",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Hanging Leg Raise",
+      "muscle_group": "Core",
+      "equipment": "Bodyweight",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Cable Crunch",
+      "muscle_group": "Core",
+      "equipment": "Cable",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Ab Rollout",
+      "muscle_group": "Core",
+      "equipment": "Bodyweight",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Russian Twist",
+      "muscle_group": "Core",
+      "equipment": "Dumbbell",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Bicycle Crunch",
+      "muscle_group": "Core",
+      "equipment": "Bodyweight",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Hanging Knee Raise",
+      "muscle_group": "Core",
+      "equipment": "Bodyweight",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Dragon Flag",
+      "muscle_group": "Core",
+      "equipment": "Bodyweight",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Pallof Press",
+      "muscle_group": "Core",
+      "equipment": "Cable",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "L-Sit Hold",
+      "muscle_group": "Core",
+      "equipment": "Bodyweight",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Weighted Hanging Leg Raise",
+      "muscle_group": "Core",
+      "equipment": "Bodyweight",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Standing Ab Wheel Rollout",
+      "muscle_group": "Core",
+      "equipment": "Bodyweight",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Windshield Wiper",
+      "muscle_group": "Core",
+      "equipment": "Bodyweight",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Human Flag Hold",
+      "muscle_group": "Core",
+      "equipment": "Bodyweight",
+      "difficulty": "Legend"
+    },
+    {
+      "name": "Sit-Up",
+      "muscle_group": "Abs",
+      "equipment": "Bodyweight",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Flutter Kick",
+      "muscle_group": "Abs",
+      "equipment": "Bodyweight",
+      "difficulty": "Beginner"
+    },
+    {
+      "name": "Toe Touch Crunch",
+      "muscle_group": "Abs",
+      "equipment": "Bodyweight",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "Cable Woodchop",
+      "muscle_group": "Abs",
+      "equipment": "Cable",
+      "difficulty": "Intermediate"
+    },
+    {
+      "name": "V-Up",
+      "muscle_group": "Abs",
+      "equipment": "Bodyweight",
+      "difficulty": "Advanced"
+    },
+    {
+      "name": "Toes to Bar",
+      "muscle_group": "Abs",
+      "equipment": "Bodyweight",
+      "difficulty": "Legend"
+    }
+  ]
+}

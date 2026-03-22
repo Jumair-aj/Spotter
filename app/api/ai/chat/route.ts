@@ -16,6 +16,15 @@ export async function POST(req: Request) {
 
     const { messages } = await req.json()
 
+    // Normalize messages to ensure each has a 'content' field
+    const normalizedMessages = messages.map((m: any) => ({
+        ...m,
+        content: m.content ||
+            (Array.isArray(m.parts)
+                ? m.parts.map((p: any) => p.type === 'text' ? p.text : '').join('')
+                : '')
+    }))
+
     // Define the system intelligence prompt mapping to user rules
     const systemPrompt = `
 You are SpotterAI, an AI-Driven Gym Companion.
@@ -27,8 +36,8 @@ Keep responses concise, distraction-free, and purely focused on the workout.
     const result = streamText({
         model: mistral('mistral-large-latest'),
         system: systemPrompt,
-        messages,
+        messages: normalizedMessages,
     })
 
-    return result.toTextStreamResponse()
+    return result.toUIMessageStreamResponse()
 }

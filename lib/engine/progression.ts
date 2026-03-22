@@ -1,4 +1,5 @@
 export type ExperienceLevel = 'Beginner' | 'Intermediate' | 'Advanced';
+export type ExerciseDifficulty = ExperienceLevel | 'Legend';
 export type Goal = 'Build Muscle' | 'Lose Weight' | 'Strength';
 
 export interface ExerciseDefinition {
@@ -6,7 +7,7 @@ export interface ExerciseDefinition {
     name: string;
     muscle_group: string;
     equipment: string | null;
-    difficulty: ExperienceLevel;
+    difficulty: ExerciseDifficulty;
 }
 
 export interface WorkoutTemplate {

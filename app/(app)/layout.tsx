@@ -26,8 +26,8 @@ export default async function AppLayout({
     }
 
     return (
-        <div className="flex flex-col h-screen max-w-md mx-auto relative overflow-hidden bg-black font-sans selection:bg-[var(--color-brand-primary)]/30">
-            <main className="flex-1 overflow-y-auto pb-32">
+        <div className="flex flex-col h-screen max-w-md relative overflow-hidden bg-[var(--color-brand-dark-bg)] font-sans selection:bg-[var(--color-brand-primary)]/30">
+            <main className="flex-1 overflow-y-auto scrollbar-hidden pb-32">
                 {children}
             </main>
 

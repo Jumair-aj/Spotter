@@ -9,15 +9,15 @@
   --color-brand-warning: #F59E0B;
   --color-brand-danger: #EF4444;
 
-  --color-brand-dark-bg: #000000;
-  --color-brand-dark-surface: #121212;
-  --color-brand-dark-card: #1A1A1A;
-  --color-brand-dark-border: #2A2A2A;
+  --color-brand-dark-bg: #0B1220;
+  --color-brand-dark-surface: #111827;
+  --color-brand-dark-card: #1A2332;
+  --color-brand-dark-border: #243044;
 }
 
 /* Base custom properties for utilities */
 :root {
-  --background: #000000;
+  --background: #0B1220;
   --foreground: #ffffff;
 }
 
@@ -30,6 +30,14 @@
 }
 
 @layer utilities {
+  /* Hide scrollbar */
+  .scrollbar-hidden {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hidden::-webkit-scrollbar {
+    display: none;
+  }
   .bg-primary-gradient {
     background: linear-gradient(135deg, var(--color-brand-primary) 0%, var(--color-brand-accent) 100%);
   }
@@ -49,7 +57,7 @@
   }
 
   .glass-dark {
-    background: rgba(0, 0, 0, 0.7);
+    background: rgba(11, 18, 32, 0.8);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
     border: 1px solid rgba(255, 255, 255, 0.05);
